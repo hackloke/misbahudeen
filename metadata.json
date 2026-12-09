@@ -1,0 +1,6 @@
+{
+  "name": "Misbaudeen Islamiy, Ganmo",
+  "description": "Official institutional website and admissions portal for Misbaudeen Islamiy, Ganmo — Centre for Qur'anic Memorization (Tahfidh), Arabic Studies, and Islamic Scholarship in Kwara State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
