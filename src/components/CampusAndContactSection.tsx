@@ -34,24 +34,24 @@ export function CampusAndContactSection() {
       case 'amber':
         return 'bg-[#B86A08]/80';
       case 'teal':
-        return 'bg-[#0C5242]/80';
+        return 'bg-[#1B4B8F]/80';
       case 'forest':
-        return 'bg-[#12452B]/80';
+        return 'bg-[#0B2247]/80';
       default:
-        return 'bg-[#0B3B2B]/80';
+        return 'bg-[#123468]/80';
     }
   }
 
   return (
     <>
       {/* SAFE, SERENE & PURPOSE-BUILT CAMPUS + TESTIMONIALS */}
-      <section id="campus" className="py-16 lg:py-20 bg-white border-b border-[#E2E8E4]">
+      <section id="campus" className="py-16 lg:py-20 bg-white border-b border-[#D9E4F2]">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="text-center max-w-xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#11241C]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F1E38]">
               Safe, Serene &amp; Purpose-Built Campus
             </h2>
-            <p className="mt-2 text-xs sm:text-sm text-[#52635B]">
+            <p className="mt-2 text-xs sm:text-sm text-[#4A5D7A]">
               Located in a peaceful environment in Ganmo with dedicated facilities for spiritual, academic, and personal
               growth.
             </p>
@@ -62,7 +62,7 @@ export function CampusAndContactSection() {
             {CAMPUS_FACILITIES.map((fac) => (
               <article
                 key={fac.id}
-                className="rounded-2xl overflow-hidden bg-white border border-[#E2E8E4] flex flex-col"
+                className="rounded-2xl overflow-hidden bg-white border border-[#D9E4F2] flex flex-col"
               >
                 <div className="relative h-36 overflow-hidden">
                   {fac.image && (
@@ -85,16 +85,16 @@ export function CampusAndContactSection() {
                   </div>
                 </div>
                 <div className="p-5 flex-1">
-                  <h3 className="text-sm font-bold text-[#11241C]">{fac.title}</h3>
-                  <p className="mt-1.5 text-xs text-[#52635B] leading-relaxed">{fac.description}</p>
+                  <h3 className="text-sm font-bold text-[#0F1E38]">{fac.title}</h3>
+                  <p className="mt-1.5 text-xs text-[#4A5D7A] leading-relaxed">{fac.description}</p>
                 </div>
               </article>
             ))}
           </div>
 
           {/* What Parents & Alumni in Ganmo Say */}
-          <div className="mt-12 rounded-2xl bg-[#ECF4F0] border border-[#DCE8E2] p-6 sm:p-9">
-            <h3 className="text-center text-lg sm:text-xl font-bold text-[#11241C]">
+          <div className="mt-12 rounded-2xl bg-[#EBF2FC] border border-[#D3E1F4] p-6 sm:p-9">
+            <h3 className="text-center text-lg sm:text-xl font-bold text-[#0F1E38]">
               What Parents &amp; Alumni in Ganmo Say
             </h3>
 
@@ -102,14 +102,14 @@ export function CampusAndContactSection() {
               {PARENT_TESTIMONIALS.map((item) => (
                 <blockquote
                   key={item.name}
-                  className="bg-white rounded-xl border border-[#DCE8E2] p-5 flex flex-col justify-between"
+                  className="bg-white rounded-xl border border-[#D3E1F4] p-5 flex flex-col justify-between"
                 >
-                  <p className="text-xs sm:text-[13px] italic text-[#52635B] leading-relaxed">
+                  <p className="text-xs sm:text-[13px] italic text-[#4A5D7A] leading-relaxed">
                     “{item.quote}”
                   </p>
-                  <footer className="mt-4 pt-3 border-t border-[#E2E8E4]">
-                    <p className="text-xs font-bold text-[#0B3B2B]">{item.name}</p>
-                    <p className="text-[11px] text-[#52635B] mt-0.5">{item.role}</p>
+                  <footer className="mt-4 pt-3 border-t border-[#D9E4F2]">
+                    <p className="text-xs font-bold text-[#123468]">{item.name}</p>
+                    <p className="text-[11px] text-[#4A5D7A] mt-0.5">{item.role}</p>
                   </footer>
                 </blockquote>
               ))}
@@ -119,13 +119,13 @@ export function CampusAndContactSection() {
       </section>
 
       {/* FREQUENTLY ASKED QUESTIONS */}
-      <section id="faq" className="py-16 lg:py-20 bg-[#F5F7F5] border-b border-[#E2E8E4]">
+      <section id="faq" className="py-16 lg:py-20 bg-[#F4F8FD] border-b border-[#D9E4F2]">
         <div className="max-w-[820px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#11241C]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0F1E38]">
               Frequently Asked Questions
             </h2>
-            <p className="mt-2 text-xs sm:text-sm text-[#52635B]">
+            <p className="mt-2 text-xs sm:text-sm text-[#4A5D7A]">
               Answers to common questions from parents and prospective students.
             </p>
           </div>
@@ -136,25 +136,25 @@ export function CampusAndContactSection() {
               return (
                 <div
                   key={faq.question}
-                  className="bg-white rounded-xl border border-[#E2E8E4] overflow-hidden"
+                  className="bg-white rounded-xl border border-[#D9E4F2] overflow-hidden"
                 >
                   <button
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
-                    className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#F8FAF8] transition-colors"
+                    className="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#F7FAFE] transition-colors"
                   >
-                    <span className="text-xs sm:text-sm font-semibold text-[#11241C]">
+                    <span className="text-xs sm:text-sm font-semibold text-[#0F1E38]">
                       {faq.question}
                     </span>
                     {isOpen ? (
-                      <Minus className="w-4 h-4 text-[#0B3B2B] shrink-0" aria-hidden="true" />
+                      <Minus className="w-4 h-4 text-[#123468] shrink-0" aria-hidden="true" />
                     ) : (
-                      <Plus className="w-4 h-4 text-[#0B3B2B] shrink-0" aria-hidden="true" />
+                      <Plus className="w-4 h-4 text-[#123468] shrink-0" aria-hidden="true" />
                     )}
                   </button>
                   {isOpen && (
-                    <div className="px-5 pb-4 pt-1 text-xs sm:text-sm text-[#52635B] leading-relaxed border-t border-[#E2E8E4]/60">
+                    <div className="px-5 pb-4 pt-1 text-xs sm:text-sm text-[#4A5D7A] leading-relaxed border-t border-[#D9E4F2]/60">
                       {faq.answer}
                     </div>
                   )}
@@ -169,26 +169,26 @@ export function CampusAndContactSection() {
       <section id="contact" className="py-16 lg:py-20 bg-white">
         <div className="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            {/* Left Column: Address, Desk & Dark Emerald Landmark Guide */}
+            {/* Left Column: Address, Desk & Deep Royal Blue Landmark Guide */}
             <div className="lg:col-span-6">
-              <p className="text-xs font-semibold tracking-wider uppercase text-[#0B3B2B]">
+              <p className="text-xs font-semibold tracking-wider uppercase text-[#123468]">
                 Visit or Contact Us
               </p>
-              <h2 className="mt-1.5 text-2xl sm:text-3xl font-bold text-[#11241C] leading-tight">
+              <h2 className="mt-1.5 text-2xl sm:text-3xl font-bold text-[#0F1E38] leading-tight">
                 Get in Touch With Misbaudeen Islamiy, Ganmo
               </h2>
-              <p className="mt-2.5 text-xs sm:text-sm text-[#52635B] leading-relaxed">
+              <p className="mt-2.5 text-xs sm:text-sm text-[#4A5D7A] leading-relaxed">
                 Our administrative office is open Monday to Saturday for parent inquiries, campus tours, and physical
                 admission form collection.
               </p>
 
               <div className="mt-6 space-y-4">
-                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#F8FAF8] border border-[#E2E8E4]">
-                  <span className="w-9 h-9 rounded-lg bg-[#0B3B2B] text-white flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#F7FAFE] border border-[#D9E4F2]">
+                  <span className="w-9 h-9 rounded-lg bg-[#123468] text-white flex items-center justify-center shrink-0">
                     <MapPin className="w-4 h-4" aria-hidden="true" />
                   </span>
-                  <div className="text-xs text-[#52635B] leading-relaxed">
-                    <p className="font-bold text-[#11241C] mb-0.5">Campus Address</p>
+                  <div className="text-xs text-[#4A5D7A] leading-relaxed">
+                    <p className="font-bold text-[#0F1E38] mb-0.5">Campus Address</p>
                     <p>
                       Plot 12, Misbaudeen Close, Off Ilorin–Ajase-Ipo Express Road, Behind Ganmo Central Mosque, Ganmo,
                       Ifelodun LGA, Kwara State, Nigeria.
@@ -196,19 +196,19 @@ export function CampusAndContactSection() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#F8FAF8] border border-[#E2E8E4]">
-                  <span className="w-9 h-9 rounded-lg bg-[#0B3B2B] text-white flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#F7FAFE] border border-[#D9E4F2]">
+                  <span className="w-9 h-9 rounded-lg bg-[#123468] text-white flex items-center justify-center shrink-0">
                     <Phone className="w-4 h-4" aria-hidden="true" />
                   </span>
-                  <div className="text-xs text-[#52635B] leading-relaxed">
-                    <p className="font-bold text-[#11241C] mb-0.5">Contact Person &amp; WhatsApp</p>
-                    <p className="tabular-nums font-medium text-[#0B3B2B]">+2348166204021, +2348032457777</p>
+                  <div className="text-xs text-[#4A5D7A] leading-relaxed">
+                    <p className="font-bold text-[#0F1E38] mb-0.5">Contact Person &amp; WhatsApp</p>
+                    <p className="tabular-nums font-medium text-[#123468]">+2348166204021, +2348032457777</p>
                     <p>Email: admissions@misbaudeenganmo.edu.ng</p>
                   </div>
                 </div>
 
-                {/* Dark Emerald Landmark Guide Strip */}
-                <div className="rounded-xl bg-[#0B3B2B] text-white p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
+                {/* Deep Royal Blue Landmark Guide Strip */}
+                <div className="rounded-xl bg-[#123468] text-white p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4">
                   <div>
                     <p className="text-[10px] font-bold tracking-wider uppercase text-[#F5B041]">
                       Landmark Guide
@@ -220,7 +220,7 @@ export function CampusAndContactSection() {
                   <button
                     type="button"
                     onClick={() => setShowMapModal(true)}
-                    className="px-3.5 py-2 text-xs font-semibold text-[#11241C] bg-[#D9820B] hover:bg-[#EA931B] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                    className="px-3.5 py-2 text-xs font-semibold text-[#0F1E38] bg-[#D9820B] hover:bg-[#EA931B] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     Directions →
                   </button>
@@ -230,19 +230,19 @@ export function CampusAndContactSection() {
 
             {/* Right Column: Send a Message to Administration Card */}
             <div className="lg:col-span-6">
-              <div className="rounded-2xl bg-white border border-[#E2E8E4] p-6 sm:p-8 shadow-sm">
-                <h3 className="text-base sm:text-lg font-bold text-[#11241C]">
+              <div className="rounded-2xl bg-white border border-[#D9E4F2] p-6 sm:p-8 shadow-sm">
+                <h3 className="text-base sm:text-lg font-bold text-[#0F1E38]">
                   Send a Message to the Administration
                 </h3>
 
                 {sent ? (
-                  <div className="mt-5 p-5 rounded-xl bg-[#ECF4F0] border border-[#0B3B2B]/25 flex items-start gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-[#0B3B2B] shrink-0 mt-0.5" aria-hidden="true" />
-                    <div className="text-xs text-[#52635B] leading-relaxed">
-                      <p className="text-sm font-bold text-[#11241C]">Message Received</p>
+                  <div className="mt-5 p-5 rounded-xl bg-[#EBF2FC] border border-[#123468]/25 flex items-start gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-[#123468] shrink-0 mt-0.5" aria-hidden="true" />
+                    <div className="text-xs text-[#4A5D7A] leading-relaxed">
+                      <p className="text-sm font-bold text-[#0F1E38]">Message Received</p>
                       <p className="mt-1">
                         Assalamu Alaikum, {fullName}. Our Ganmo Administrative Office has received your inquiry on{' '}
-                        <strong className="text-[#11241C]">{topic}</strong> and will respond via {phone}.
+                        <strong className="text-[#0F1E38]">{topic}</strong> and will respond via {phone}.
                       </p>
                       <button
                         type="button"
@@ -250,7 +250,7 @@ export function CampusAndContactSection() {
                           setSent(false);
                           setMessage('');
                         }}
-                        className="mt-3 font-semibold text-[#0B3B2B] underline underline-offset-4 cursor-pointer"
+                        className="mt-3 font-semibold text-[#123468] underline underline-offset-4 cursor-pointer"
                       >
                         Send Another Message
                       </button>
@@ -269,7 +269,7 @@ export function CampusAndContactSection() {
                           value={fullName}
                           onChange={(e) => setFullName(e.target.value)}
                           placeholder="Your Full Name"
-                          className="w-full bg-[#F8FAF8] border border-[#D4DDD8] focus:border-[#0B3B2B] px-3.5 py-2.5 text-sm text-[#11241C] rounded-lg"
+                          className="w-full bg-[#F7FAFE] border border-[#C9D8EC] focus:border-[#123468] px-3.5 py-2.5 text-sm text-[#0F1E38] rounded-lg"
                         />
                       </div>
                       <div>
@@ -282,7 +282,7 @@ export function CampusAndContactSection() {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="Phone / WhatsApp Number"
-                          className="w-full bg-[#F8FAF8] border border-[#D4DDD8] focus:border-[#0B3B2B] px-3.5 py-2.5 text-sm text-[#11241C] rounded-lg"
+                          className="w-full bg-[#F7FAFE] border border-[#C9D8EC] focus:border-[#123468] px-3.5 py-2.5 text-sm text-[#0F1E38] rounded-lg"
                         />
                       </div>
                     </div>
@@ -295,7 +295,7 @@ export function CampusAndContactSection() {
                         id="contact-topic"
                         value={topic}
                         onChange={(e) => setTopic(e.target.value)}
-                        className="w-full bg-[#F8FAF8] border border-[#D4DDD8] focus:border-[#0B3B2B] px-3.5 py-2.5 text-sm text-[#11241C] rounded-lg"
+                        className="w-full bg-[#F7FAFE] border border-[#C9D8EC] focus:border-[#123468] px-3.5 py-2.5 text-sm text-[#0F1E38] rounded-lg"
                       >
                         <option value="General Admission Inquiry">General Admission Inquiry</option>
                         <option value="I'dadiyyah & Thanawiyyah Placement">
@@ -320,7 +320,7 @@ export function CampusAndContactSection() {
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         placeholder="Write your message or question here..."
-                        className="w-full bg-[#F8FAF8] border border-[#D4DDD8] focus:border-[#0B3B2B] px-3.5 py-2.5 text-sm text-[#11241C] rounded-lg"
+                        className="w-full bg-[#F7FAFE] border border-[#C9D8EC] focus:border-[#123468] px-3.5 py-2.5 text-sm text-[#0F1E38] rounded-lg"
                       />
                     </div>
 
@@ -328,7 +328,7 @@ export function CampusAndContactSection() {
 
                     <button
                       type="submit"
-                      className="w-full py-3 px-5 text-sm font-semibold text-white bg-[#0B3B2B] hover:bg-[#07271C] rounded-lg transition-colors cursor-pointer"
+                      className="w-full py-3 px-5 text-sm font-semibold text-white bg-[#123468] hover:bg-[#0A1D3D] rounded-lg transition-colors cursor-pointer"
                     >
                       Send Message
                     </button>
@@ -346,19 +346,19 @@ export function CampusAndContactSection() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="directions-modal-title"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#07271C]/65 backdrop-blur-[2px]"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0A1D3D]/65 backdrop-blur-[2px]"
           onClick={() => setShowMapModal(false)}
         >
           <div
-            className="w-full max-w-lg bg-white rounded-2xl border border-[#E2E8E4] p-6 sm:p-7"
+            className="w-full max-w-lg bg-white rounded-2xl border border-[#D9E4F2] p-6 sm:p-7"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#E2E8E4]">
+            <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#D9E4F2]">
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-wider text-[#D9820B]">
                   Campus Directions
                 </p>
-                <h3 id="directions-modal-title" className="text-lg font-bold text-[#11241C] mt-0.5">
+                <h3 id="directions-modal-title" className="text-lg font-bold text-[#0F1E38] mt-0.5">
                   Reaching Misbaudeen Islamiy, Ganmo
                 </h3>
               </div>
@@ -366,24 +366,24 @@ export function CampusAndContactSection() {
                 type="button"
                 onClick={() => setShowMapModal(false)}
                 aria-label="Close directions"
-                className="p-1.5 text-[#52635B] hover:text-[#11241C] cursor-pointer"
+                className="p-1.5 text-[#4A5D7A] hover:text-[#0F1E38] cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="mt-4 space-y-3 text-xs sm:text-sm text-[#52635B] leading-relaxed">
+            <div className="mt-4 space-y-3 text-xs sm:text-sm text-[#4A5D7A] leading-relaxed">
               <p>
-                <strong className="text-[#11241C]">From Ilorin (Offa Garage / Sawmill):</strong> Drive south along the
+                <strong className="text-[#0F1E38]">From Ilorin (Offa Garage / Sawmill):</strong> Drive south along the
                 Ilorin–Ajase-Ipo Express Road toward Ganmo. Immediately past Ganmo Market Junction, turn left by Ganmo
                 Central Mosque onto Misbaudeen Close (Plot 12).
               </p>
               <p>
-                <strong className="text-[#11241C]">From Amoyo / Ajase-Ipo:</strong> Head north past Amoyo Bridge toward
+                <strong className="text-[#0F1E38]">From Amoyo / Ajase-Ipo:</strong> Head north past Amoyo Bridge toward
                 Ganmo Market Junction; take the right access road behind the Central Mosque.
               </p>
-              <div className="p-4 rounded-xl bg-[#F5F7F5] border border-[#E2E8E4] text-xs space-y-1">
-                <p className="font-semibold text-[#0B3B2B]">Office &amp; Tour Hours</p>
+              <div className="p-4 rounded-xl bg-[#F4F8FD] border border-[#D9E4F2] text-xs space-y-1">
+                <p className="font-semibold text-[#123468]">Office &amp; Tour Hours</p>
                 <p>Monday – Thursday: 8:30 AM – 6:30 PM · Friday: 8:30 AM – 12:30 PM</p>
                 <p>Saturday Screening &amp; Tours: 9:00 AM – 2:00 PM</p>
               </div>
@@ -393,7 +393,7 @@ export function CampusAndContactSection() {
               <button
                 type="button"
                 onClick={() => setShowMapModal(false)}
-                className="px-5 py-2 text-xs font-semibold text-white bg-[#0B3B2B] hover:bg-[#07271C] rounded-lg cursor-pointer"
+                className="px-5 py-2 text-xs font-semibold text-white bg-[#123468] hover:bg-[#0A1D3D] rounded-lg cursor-pointer"
               >
                 Close Guide
               </button>

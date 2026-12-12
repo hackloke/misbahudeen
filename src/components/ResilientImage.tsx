@@ -21,7 +21,7 @@ export function ResilientImage({
 
   return (
     <figure className={`flex flex-col ${className}`}>
-      <div className="relative flex-1 overflow-hidden bg-[#EBE6DC] border border-[#E5DFD2]">
+      <div className="relative flex-1 overflow-hidden bg-[#EBF2FC] border border-[#D9E4F2]">
         {!hasError ? (
           <img
             src={src}
@@ -31,14 +31,14 @@ export function ResilientImage({
             className={`${imgClassName} transition-opacity duration-300`}
           />
         ) : (
-          <div className="w-full h-full min-h-[260px] flex flex-col items-center justify-center p-8 text-center bg-[#F1EDE4]">
+          <div className="w-full h-full min-h-[260px] flex flex-col items-center justify-center p-8 text-center bg-[#F4F8FD]">
             <svg
               width="48"
               height="48"
               viewBox="0 0 48 48"
               fill="none"
               aria-hidden="true"
-              className="text-[#14532D] mb-4"
+              className="text-[#123468] mb-4"
             >
               <path
                 d="M24 4L29.5 13.5L40.5 13.5L35 23L40.5 32.5L29.5 32.5L24 42L18.5 32.5L7.5 32.5L13 23L7.5 13.5L18.5 13.5L24 4Z"
@@ -47,13 +47,13 @@ export function ResilientImage({
               />
               <circle cx="24" cy="23" r="5" stroke="currentColor" strokeWidth="1.5" />
             </svg>
-            <p className="font-editorial text-xl text-[#1A1815]">{fallbackTitle}</p>
-            <p className="text-xs text-[#57524A] mt-1">{alt}</p>
+            <p className="font-editorial text-xl text-[#0F1E38]">{fallbackTitle}</p>
+            <p className="text-xs text-[#4A5D7A] mt-1">{alt}</p>
           </div>
         )}
       </div>
       {caption && (
-        <figcaption className="mt-2.5 text-xs font-editorial italic text-[#57524A]">
+        <figcaption className="mt-2.5 text-xs font-editorial italic text-[#4A5D7A]">
           {caption}
         </figcaption>
       )}

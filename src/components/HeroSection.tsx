@@ -38,7 +38,7 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
               <span className="text-[#F5B041]">Sacred Knowledge</span> &amp; Moral Excellence
             </h2>
 
-            <p className="mt-4 text-sm sm:text-[15px] text-[#D7E6DF] leading-relaxed max-w-2xl">
+            <p className="mt-4 text-sm sm:text-[15px] text-[#D6E5FA] leading-relaxed max-w-2xl">
               Welcome to <strong className="font-semibold text-white">Misbaudeen Islamiy, Ganmo</strong> — a premier
               citadel of Qur’anic recitation and Tajweed, classical Arabic scholarship, sound Islamic jurisprudence
               (Fiqh), and exemplary character building (Tarbiyah) serving families across Ganmo, Amoyo, and Ilorin for
@@ -49,7 +49,7 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
               <a
                 href="#entry-points"
-                className="inline-flex items-center gap-2 px-5 py-3 text-xs sm:text-sm font-semibold text-[#11241C] bg-[#D9820B] hover:bg-[#EA931B] rounded-lg transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-2 px-5 py-3 text-xs sm:text-sm font-semibold text-[#0F1E38] bg-[#D9820B] hover:bg-[#EA931B] rounded-lg transition-colors whitespace-nowrap shrink-0"
               >
                 <span>Explore Admission Entry Points</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -65,14 +65,14 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
             </div>
           </div>
 
-          {/* Right Column: Translucent Emerald Motto & Open Enrollment Streams Card */}
+          {/* Right Column: Translucent Royal Blue Motto & Open Enrollment Streams Card */}
           <div className="lg:col-span-5">
-            <div className="bg-[#0F4533]/75 backdrop-blur-sm border border-white/15 rounded-2xl p-6 sm:p-7">
+            <div className="bg-[#163F7A]/75 backdrop-blur-sm border border-white/15 rounded-2xl p-6 sm:p-7">
               <div className="flex items-center justify-between gap-4 pb-4 border-b border-white/15">
                 <span className="text-[11px] font-semibold tracking-wider uppercase text-[#F5B041]">
                   Madrasa Motto &amp; Inspiration
                 </span>
-                <span dir="rtl" lang="ar" className="font-arabic text-base text-[#D7E6DF]">
+                <span dir="rtl" lang="ar" className="font-arabic text-base text-[#D6E5FA]">
                   نُورٌ عَلَىٰ نُورٍ
                 </span>
               </div>
@@ -85,14 +85,14 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
                 >
                   يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ
                 </p>
-                <p className="mt-3 text-xs italic text-[#D7E6DF] leading-relaxed">
+                <p className="mt-3 text-xs italic text-[#D6E5FA] leading-relaxed">
                   “Allah will raise those who have believed among you and those who were given knowledge, by degrees.” —
                   [Surah Al-Mujadilah 58:11]
                 </p>
               </div>
 
               <div className="pt-5">
-                <p className="text-[11px] font-semibold tracking-wider uppercase text-[#D7E6DF]/80 mb-3">
+                <p className="text-[11px] font-semibold tracking-wider uppercase text-[#D6E5FA]/80 mb-3">
                   Open Enrollment Streams:
                 </p>
                 <ul className="space-y-2">
@@ -101,7 +101,7 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
                       <button
                         type="button"
                         onClick={() => onSelectApply(stream.id)}
-                        className="w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-lg bg-[#082C20]/70 hover:bg-[#082C20] border border-white/10 transition-colors text-left cursor-pointer group"
+                        className="w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-lg bg-[#0D254D]/75 hover:bg-[#0A1D3D] border border-white/10 transition-colors text-left cursor-pointer group"
                       >
                         <span className="text-xs font-medium text-white group-hover:text-[#F5B041] transition-colors">
                           {stream.label}
@@ -123,12 +123,12 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
           {HERO_STATS.map((stat) => (
             <div
               key={stat.label}
-              className="bg-[#0F4533]/65 border border-white/10 rounded-xl px-5 py-5 text-center"
+              className="bg-[#163F7A]/65 border border-white/15 rounded-xl px-5 py-5 text-center"
             >
               <p className="text-2xl sm:text-3xl font-bold text-[#F5B041] tabular-nums">
                 {stat.value}
               </p>
-              <p className="mt-1.5 text-xs text-[#D7E6DF] leading-snug">{stat.label}</p>
+              <p className="mt-1.5 text-xs text-[#D6E5FA] leading-snug">{stat.label}</p>
             </div>
           ))}
         </div>

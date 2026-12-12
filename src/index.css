@@ -5,17 +5,17 @@
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
 
-  --color-emerald-deep: #07271C;
-  --color-emerald-dark: #0B3B2B;
-  --color-emerald-mid: #11523C;
-  --color-emerald-tint: #ECF4F0;
+  --color-blue-deep: #0A1D3D;
+  --color-blue-primary: #123468;
+  --color-blue-mid: #1B498C;
+  --color-blue-tint: #EBF2FC;
   --color-amber-gold: #D9820B;
   --color-amber-bright: #F5B041;
   --color-canvas: #FFFFFF;
-  --color-canvas-soft: #F5F7F5;
-  --color-ink: #11241C;
-  --color-ink-muted: #52635B;
-  --color-line: #E2E8E4;
+  --color-canvas-soft: #F4F8FD;
+  --color-ink: #0F1E38;
+  --color-ink-muted: #4A5D7A;
+  --color-line: #D9E4F2;
 }
 
 @layer base {
@@ -30,7 +30,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-amber-gold);
+    outline: 2px solid var(--color-blue-mid);
     outline-offset: 2px;
   }
 }
@@ -43,13 +43,13 @@
   font-family: var(--font-serif);
 }
 
-/* Subtle Islamic geometric tessellation for dark emerald hero & process panels */
+/* Subtle Islamic geometric tessellation for deep royal blue hero & process panels */
 .islamic-pattern-bg {
-  background-color: #093325;
+  background-color: #0F2D5C;
   background-image:
-    radial-gradient(circle at 18% 22%, rgba(217, 130, 11, 0.12), transparent 45%),
-    radial-gradient(circle at 82% 75%, rgba(20, 108, 76, 0.25), transparent 50%),
-    url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3C/g%3E%3C/svg%3E");
+    radial-gradient(circle at 18% 22%, rgba(217, 130, 11, 0.14), transparent 45%),
+    radial-gradient(circle at 82% 75%, rgba(37, 99, 235, 0.28), transparent 52%),
+    url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='10'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 @media (prefers-reduced-motion: reduce) {

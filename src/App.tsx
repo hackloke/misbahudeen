@@ -46,7 +46,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#11241C]">
+    <div className="min-h-screen flex flex-col bg-white text-[#0F1E38]">
       <Header
         onSelectApply={handleSelectApply}
         onOpenPortal={() => setPortalOpen(true)}
