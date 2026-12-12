@@ -13,7 +13,7 @@ export function Footer({ onSelectApply, onOpenPortal }: FooterProps) {
           {/* Brand & Mission */}
           <div className="lg:col-span-4">
             <p dir="rtl" lang="ar" className="font-arabic text-2xl text-[#F5B041] leading-snug">
-              مَدْرَسَةُ مِصْبَاحِ الدِّينِ الإِسْلَامِيَّةِ
+              مَدْرَسَةُ مِصْبَاحِ الدِّينِ الإِسْلَامِيَّةِ — غاما
             </p>
             <p className="mt-1 text-base font-bold text-white">Misbaudeen Islamiy, Ganmo</p>
             <p className="mt-2.5 text-xs text-[#9CBBE3] leading-relaxed max-w-xs">

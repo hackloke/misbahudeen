@@ -22,7 +22,7 @@ export function HeroSection({ onSelectApply }: HeroSectionProps) {
                 className="font-arabic font-bold text-white leading-[1.35]"
                 style={{ fontSize: 'clamp(2.25rem, 4vw, 3.35rem)' }}
               >
-                مَدْرَسَةُ مِصْبَاحِ الدِّينِ الإِسْلَامِيَّةِ — غَانْمُو
+                مَدْرَسَةُ مِصْبَاحِ الدِّينِ الإِسْلَامِيَّةِ — غاما
               </h1>
               <p className="font-arabic text-base sm:text-lg text-[#F5B041]/95 mt-2.5 leading-relaxed">
                 « طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ • خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ »
